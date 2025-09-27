@@ -156,13 +156,13 @@ const Portfolio = () => {
       <section id="about" className="py-24 px-6 bg-gray-50" data-section="about">
         <div className="max-w-6xl mx-auto">
           <div className={`transition-all duration-1000 delay-200 ${isVisible.about ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}>
-            <h2 className="text-5xl font-light tracking-tight mb-16 text-center">About Me</h2>
-            <div className="grid md:grid-cols-2 gap-16 items-center">
-              <div>
-                <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+            <h2 className="text-4xl md:text-5xl font-light tracking-tight mb-16 text-center">About Me</h2>
+            <div className="grid md:grid-cols-2 gap-16 items-start">
+              <div className="text-left">
+                <p className="text-lg text-gray-600 mb-6 leading-relaxed text-justify">
                   {mockData.about.description}
                 </p>
-                <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+                <p className="text-lg text-gray-600 mb-8 leading-relaxed text-justify">
                   {mockData.about.passion}
                 </p>
                 <div className="flex flex-wrap gap-3">
@@ -177,17 +177,17 @@ const Portfolio = () => {
                 <Card className="p-6 border-0 shadow-sm">
                   <div className="flex items-center gap-4 mb-4">
                     <GraduationCap className="h-6 w-6 text-blue-600" />
-                    <h3 className="font-medium">Education</h3>
+                    <h3 className="font-medium text-left">Education</h3>
                   </div>
-                  <p className="text-gray-600">B.Tech in Computer Science (AI & ML)</p>
-                  <p className="text-sm text-gray-500">Vaagdevi College of Engineering • 83.6%</p>
+                  <p className="text-gray-600 text-left">B.Tech in Computer Science (AI & ML)</p>
+                  <p className="text-sm text-gray-500 text-left">Vaagdevi College of Engineering • 83.6%</p>
                 </Card>
                 <Card className="p-6 border-0 shadow-sm">
                   <div className="flex items-center gap-4 mb-4">
                     <MapPin className="h-6 w-6 text-blue-600" />
-                    <h3 className="font-medium">Location</h3>
+                    <h3 className="font-medium text-left">Location</h3>
                   </div>
-                  <p className="text-gray-600">Warangal, Telangana</p>
+                  <p className="text-gray-600 text-left">Warangal, Telangana</p>
                 </Card>
               </div>
             </div>
