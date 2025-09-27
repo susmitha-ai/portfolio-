@@ -484,17 +484,17 @@ const Portfolio = () => {
       <footer className="py-12 px-6 bg-gradient-to-r from-slate-900 via-blue-900 to-indigo-900 border-t border-blue-200">
         <div className="max-w-6xl mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between">
-            <div className="text-gray-600 text-sm mb-4 md:mb-0">
+            <div className="text-gray-300 text-sm mb-4 md:mb-0">
               © 2025 Susmitha Sulige. Built with React & Tailwind CSS.
             </div>
             <div className="flex gap-6">
-              <a href={mockData.contact.social.linkedin} className="text-gray-400 hover:text-blue-600 transition-colors">
+              <a href={mockData.contact.social.linkedin} className="text-gray-400 hover:text-blue-300 transition-colors">
                 <Linkedin className="h-4 w-4" />
               </a>
-              <a href={mockData.contact.social.github} className="text-gray-400 hover:text-blue-600 transition-colors">
+              <a href={mockData.contact.social.github} className="text-gray-400 hover:text-blue-300 transition-colors">
                 <Github className="h-4 w-4" />
               </a>
-              <a href={`mailto:${mockData.contact.email}`} className="text-gray-400 hover:text-blue-600 transition-colors">
+              <a href={`mailto:${mockData.contact.email}`} className="text-gray-400 hover:text-blue-300 transition-colors">
                 <Mail className="h-4 w-4" />
               </a>
             </div>
