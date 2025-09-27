@@ -104,7 +104,7 @@ const Portfolio = () => {
       </header>
 
       {/* Hero Section */}
-      <section id="hero" className="pt-32 pb-24 px-6" data-section="hero">
+      <section id="hero" className="pt-32 pb-24 px-6 bg-gradient-to-br from-blue-50 via-white to-blue-100" data-section="hero">
         <div className="max-w-6xl mx-auto">
           <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${isVisible.hero ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}>
             {/* Text Content */}
