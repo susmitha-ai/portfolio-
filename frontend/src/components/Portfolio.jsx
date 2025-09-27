@@ -374,7 +374,7 @@ const Portfolio = () => {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 px-6 bg-gray-50" data-section="contact">
+      <section id="contact" className="py-24 px-6 bg-gradient-to-br from-blue-100 via-teal-50 to-blue-50" data-section="contact">
         <div className="max-w-4xl mx-auto">
           <div className={`transition-all duration-1000 delay-600 ${isVisible.contact ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}>
             <div className="text-center mb-16">
