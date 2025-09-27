@@ -269,7 +269,7 @@ const Portfolio = () => {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="py-24 px-6" data-section="projects">
+      <section id="projects" className="py-24 px-6 bg-gradient-to-r from-white via-gray-50 to-blue-50" data-section="projects">
         <div className="max-w-6xl mx-auto">
           <div className={`transition-all duration-1000 delay-500 ${isVisible.projects ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}>
             <h2 className="text-5xl font-light tracking-tight mb-4 text-center">Featured Projects</h2>
