@@ -106,28 +106,53 @@ const Portfolio = () => {
       {/* Hero Section */}
       <section id="hero" className="pt-32 pb-24 px-6" data-section="hero">
         <div className="max-w-6xl mx-auto">
-          <div className={`transition-all duration-1000 ${isVisible.hero ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}>
-            <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-black mb-8 text-center md:text-left">
-              Susmitha Sulige
-            </h1>
-            <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl font-light leading-relaxed">
-              {mockData.hero.tagline}
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button 
-                onClick={() => scrollToSection('projects')}
-                className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md transition-all duration-200 group"
-              >
-                View My Work
-                <ChevronRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </Button>
-              <Button 
-                variant="outline" 
-                onClick={() => scrollToSection('contact')}
-                className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-3 rounded-md transition-all duration-200"
-              >
-                Get In Touch
-              </Button>
+          <div className={`grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${isVisible.hero ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}>
+            {/* Text Content */}
+            <div>
+              <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-black mb-8">
+                Susmitha Sulige
+              </h1>
+              <p className="text-xl md:text-2xl text-gray-600 mb-8 font-light leading-relaxed">
+                {mockData.hero.tagline}
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button 
+                  onClick={() => scrollToSection('projects')}
+                  className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md transition-all duration-200 group"
+                >
+                  View My Work
+                  <ChevronRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                </Button>
+                <Button 
+                  variant="outline" 
+                  onClick={() => scrollToSection('contact')}
+                  className="border-gray-300 text-gray-700 hover:bg-gray-50 px-8 py-3 rounded-md transition-all duration-200"
+                >
+                  Get In Touch
+                </Button>
+              </div>
+            </div>
+            
+            {/* Photo Placeholder */}
+            <div className="flex justify-center md:justify-end">
+              <div className="relative">
+                <div className="w-80 h-96 bg-gray-100 rounded-2xl shadow-lg overflow-hidden group hover:shadow-xl transition-all duration-300">
+                  <div className="w-full h-full bg-gradient-to-br from-gray-50 to-gray-200 flex items-center justify-center">
+                    <div className="text-center text-gray-400">
+                      <div className="w-16 h-16 bg-gray-300 rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <svg className="w-8 h-8 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
+                        </svg>
+                      </div>
+                      <p className="text-sm font-medium">Professional Photo</p>
+                      <p className="text-xs mt-1">Coming Soon</p>
+                    </div>
+                  </div>
+                </div>
+                {/* Decorative Elements */}
+                <div className="absolute -top-4 -right-4 w-8 h-8 bg-blue-100 rounded-full opacity-60"></div>
+                <div className="absolute -bottom-6 -left-6 w-12 h-12 bg-gray-200 rounded-full opacity-40"></div>
+              </div>
             </div>
           </div>
         </div>
