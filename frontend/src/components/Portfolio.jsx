@@ -133,21 +133,15 @@ const Portfolio = () => {
               </div>
             </div>
             
-            {/* Photo Placeholder */}
+            {/* Professional Photo */}
             <div className="flex justify-center md:justify-end">
               <div className="relative">
                 <div className="w-80 h-96 bg-gray-100 rounded-2xl shadow-lg overflow-hidden group hover:shadow-xl transition-all duration-300">
-                  <div className="w-full h-full bg-gradient-to-br from-gray-50 to-gray-200 flex items-center justify-center">
-                    <div className="text-center text-gray-400">
-                      <div className="w-16 h-16 bg-gray-300 rounded-full mx-auto mb-4 flex items-center justify-center">
-                        <svg className="w-8 h-8 text-gray-500" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clipRule="evenodd" />
-                        </svg>
-                      </div>
-                      <p className="text-sm font-medium">Professional Photo</p>
-                      <p className="text-xs mt-1">Coming Soon</p>
-                    </div>
-                  </div>
+                  <img 
+                    src="https://customer-assets.emergentagent.com/job_susmitha-tech/artifacts/wcppocty_susmitha1.jpg"
+                    alt="Susmitha Sulige - AI/ML Engineering Student"
+                    className="w-full h-full object-cover object-center"
+                  />
                 </div>
                 {/* Decorative Elements */}
                 <div className="absolute -top-4 -right-4 w-8 h-8 bg-blue-100 rounded-full opacity-60"></div>
