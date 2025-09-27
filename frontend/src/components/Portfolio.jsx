@@ -107,11 +107,10 @@ const Portfolio = () => {
       <section id="hero" className="pt-32 pb-24 px-6" data-section="hero">
         <div className="max-w-6xl mx-auto">
           <div className={`transition-all duration-1000 ${isVisible.hero ? 'translate-y-0 opacity-100' : 'translate-y-12 opacity-0'}`}>
-            <h1 className="text-7xl md:text-8xl font-light tracking-tight text-black mb-6 leading-none">
-              Susmitha<br />
-              <span className="text-gray-400">Sulige</span>
+            <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-black mb-8 text-center md:text-left">
+              Susmitha Sulige
             </h1>
-            <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl font-light">
+            <p className="text-4xl md:text-6xl text-gray-600 mb-8 max-w-4xl font-light leading-tight">
               {mockData.hero.tagline}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
