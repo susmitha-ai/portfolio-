@@ -284,19 +284,24 @@ const Portfolio = () => {
                   <div className={`grid md:grid-cols-2 gap-0 ${index % 2 === 1 ? 'md:grid-flow-col-dense' : ''}`}>
                     <div className={`bg-gray-100 p-8 flex items-center justify-center ${index % 2 === 1 ? 'md:col-start-2' : ''}`}>
                       <div className="w-full max-w-md">
-                        <div className="bg-white rounded-lg shadow-md p-6 transform group-hover:scale-105 transition-transform duration-300">
-                          <div className="flex items-center justify-between mb-4">
+                        <div className="bg-white rounded-lg shadow-md overflow-hidden transform group-hover:scale-105 transition-transform duration-300">
+                          <div className="flex items-center justify-between p-3 bg-gray-50">
                             <div className="flex space-x-2">
                               <div className="w-3 h-3 bg-red-400 rounded-full"></div>
                               <div className="w-3 h-3 bg-yellow-400 rounded-full"></div>
                               <div className="w-3 h-3 bg-green-400 rounded-full"></div>
                             </div>
                           </div>
-                          <div className="space-y-3">
-                            <div className="h-2 bg-gray-200 rounded w-3/4"></div>
-                            <div className="h-2 bg-blue-200 rounded w-1/2"></div>
-                            <div className="h-8 bg-blue-100 rounded"></div>
-                            <div className="h-2 bg-gray-200 rounded w-5/6"></div>
+                          <div className="h-48 overflow-hidden">
+                            <img 
+                              src={
+                                index === 0 ? "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86" :
+                                index === 1 ? "https://images.unsplash.com/photo-1460925895917-afdab827c52f" :
+                                "https://images.unsplash.com/photo-1658297063569-162817482fb6"
+                              }
+                              alt={`${project.title} Preview`}
+                              className="w-full h-full object-cover"
+                            />
                           </div>
                         </div>
                       </div>
