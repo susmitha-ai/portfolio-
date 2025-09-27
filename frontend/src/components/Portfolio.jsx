@@ -110,7 +110,7 @@ const Portfolio = () => {
             <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-black mb-8 text-center md:text-left">
               Susmitha Sulige
             </h1>
-            <p className="text-4xl md:text-6xl text-gray-600 mb-8 max-w-4xl font-light leading-tight">
+            <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl font-light leading-relaxed">
               {mockData.hero.tagline}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
